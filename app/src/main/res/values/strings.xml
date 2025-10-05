@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyType</string>
+
+    <string name="text_question_number">Pertanyaan 1/8</string>
+    <string name="text_placeholder_question">Teks pertanyaan akan muncul di sini?</string>
+    <string name="option_a">Pilihan A</string>
+    <string name="option_b">Pilihan B</string>
+    <string name="button_next">Selanjutnya</string>
+
+    <string name="title_personality">Jelajahi Diri</string>
+    <string name="subtitle_personality">Pahami Tipe Kepribadian Anda</string>
+    <string name="label_total_soal">8 Soal</string>
+    <string name="title_interest">Cek Minat</string>
+    <string name="subtitle_interest">Kenali Minat dan Potensi Karir</string>
+    <string name="button_start">MULAI TES</string>
+    <string name="button_disabled_feature">FITUR SEGERA HADIR</string>
+</resources>
